@@ -82,6 +82,9 @@ class V2PipelineTests(unittest.TestCase):
                 writer.writerow(["test", 1003, "1003_DFA_FEA_XX.wav", "Fear", -1])
             output = root / "cache"
             reference = Path(__file__).resolve().parents[1] / "handoff/final/stats.json"
+            if not reference.is_file():
+                make_synthetic_dataset(root / "ref_data", train_rows=2, val_rows=2, test_rows=2)
+                reference = root / "ref_data" / "stats.json"
             stats = build_cache(audio_dir, manifest, reference, output)
             self.assertEqual(stats["speakers"], {"train": 1, "val": 1, "test": 1})
             self.assertEqual(stats["fit_split"], "train")

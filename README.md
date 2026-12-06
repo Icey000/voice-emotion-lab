@@ -1,10 +1,9 @@
-# Voice Emotion Lab · Speech Emotion Recognition (Social Robotics)
+# Voice Emotion Lab · 语音情绪识别实验台 (Social Robotics)
 
-An end-to-end 5-class Speech Emotion Recognition (**Happy, Neutral, Sad, Disgust, Anger**) project comparing from-scratch CNNs and transfer-learning CNNs (ImageNet `ResNet18` and AudioSet `PANNs Cnn14`), evaluated across unseen dramas (M³ED) and strictly actor-disjoint speakers (CREMA-D), paired with a live browser-based dual-model web demo.
+An end-to-end 5-class Speech Emotion Recognition (**Happy, Neutral, Sad, Disgust, Anger**) project comparing from-scratch CNNs and transfer-learning CNNs (ImageNet `ResNet18` and AudioSet `PANNs Cnn14`), evaluated across unseen dramas (M³ED) and strictly actor-disjoint speakers (CREMA-D), paired with a bilingual (`EN / 中文`) live browser-based dual-model web demo.
 
-- **Full Project Chronicles**: [English](docs/PROJECT_STORY_CHRONICLE_EN.md) · [中文全流程实录](docs/PROJECT_STORY_CHRONICLE_ZH.md)
-- **Technical Reports**: [English](docs/TECHNICAL_REPORT_EN.md) · [中文完整版](docs/TECHNICAL_REPORT_ZH.md)
-- **Live Web App URL**: *(Pending Teammate C's public HTTPS deployment)*
+- **Full Project Chronicles / 全流程实录**: [English](docs/PROJECT_STORY_CHRONICLE_EN.md) · [中文全流程实录](docs/PROJECT_STORY_CHRONICLE_ZH.md)
+- **Technical Reports / 技术报告**: [English](docs/TECHNICAL_REPORT_EN.md) · [中文完整版](docs/TECHNICAL_REPORT_ZH.md)
 
 ![Experiments & Pipeline Overview](results/experiments_and_pipeline_guide.png)
 
@@ -78,5 +77,5 @@ Open `http://127.0.0.1:8765/`, click **Start recording** (or choose a `.wav` fil
 ## 4. Team Contributions
 
 - **Member A**: M³ED 5-class preprocessing, balanced 8-epoch cache generation, `valid_mask.npy`, and WAV parity verification.
-- **Member B**: Training/evaluation pipelines, Albator GPU Slurm automation with preemption resume, 8-config M³ED ablation + CREMA-D cross-speaker experiments, visualization, and documentation.
-- **Member C**: Public HTTPS web deployment, frontend integration, and live microphone acceptance testing *(in progress)*.
+- **Member B**: Training/evaluation pipelines, Albator GPU Slurm automation with preemption resume, 8-config M³ED ablation + CREMA-D cross-speaker experiments, visualization, and bilingual documentation.
+- **Member C**: Bilingual web interface integration, public HTTPS deployment, and live microphone acceptance.

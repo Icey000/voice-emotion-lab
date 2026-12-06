@@ -1,13 +1,17 @@
-:root{font:16px/1.5 "Inter","Segoe UI",sans-serif;color:#14282c;background:#f4f6f3}
+:root{font:16px/1.5 "Inter","Segoe UI","Microsoft YaHei",sans-serif;color:#14282c;background:#f4f6f3}
 *{box-sizing:border-box}main{max-width:860px;margin:0 auto;padding:40px 20px 70px}
-header{padding-bottom:18px;border-bottom:2px solid #264c4b}h1{font-size:clamp(2.2rem,7vw,3.8rem);letter-spacing:-.055em;margin:4px 0 8px;line-height:1.04}
+header{padding-bottom:18px;border-bottom:2px solid #264c4b}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar p{color:#17665b;font-weight:650;margin:0}
+.lang-btn{background:white;color:#125d55;border:1px solid #b4c6bf;padding:6px 12px;font-size:.86rem;border-radius:6px}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);letter-spacing:-.055em;margin:4px 0 8px;line-height:1.04}
 h2{font-size:1.35rem;margin:0 0 8px}h3{margin:0 0 12px}p{margin:6px 0 12px;color:#425657}
-header p:first-child{color:#17665b;font-weight:650}section{margin-top:22px;padding:24px;background:white;border:1px solid #d6dfd8;border-radius:12px}
+section{margin-top:22px;padding:24px;background:white;border:1px solid #d6dfd8;border-radius:12px}
 .controls,.axis,.line{display:flex;align-items:center;gap:12px}.controls{flex-wrap:wrap;margin:15px 0}
 button,.file{font:inherit;font-weight:600;cursor:pointer;background:#125d55;color:white;border:1px solid #125d55;border-radius:7px;padding:10px 18px}
 .file{color:#25413f;background:white;border-color:#b4c6bf}.file:focus-within,button:focus-visible{outline:3px solid #cc8615}
 #upload{max-width:100%;font-size:.85rem}#upload::file-selector-button{display:none}audio,canvas{width:100%}canvas{height:170px;background:#13272e;border-radius:5px}
 .axis,.line{justify-content:space-between;font-size:.82rem;color:#506461}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
-.line{margin:5px 0}.line span{width:60px}.line output{width:43px;text-align:right}progress{width:100%;height:8px;accent-color:#147664}
+.line{margin:5px 0}.line span{width:96px;white-space:nowrap}.line output{width:46px;text-align:right}progress{width:100%;height:8px;accent-color:#147664}
 button:disabled{opacity:.55}button[aria-pressed=true]{background:#8c423e}#status{min-height:1.5em}
 @media(max-width:550px){.results{grid-template-columns:1fr}section{padding:16px}main{padding-top:22px}}

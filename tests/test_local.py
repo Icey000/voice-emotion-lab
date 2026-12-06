@@ -15,6 +15,7 @@ from ser.predictor import EmotionPredictor
 BUNDLE = Path(__file__).resolve().parents[1] / "handoff" / "preview"
 
 
+@unittest.skipUnless(BUNDLE.is_dir(), "Requires local handoff/preview bundle")
 class LocalIntegrationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -63,7 +64,10 @@ class LocalIntegrationTests(unittest.TestCase):
         self.assertEqual(cf["purpose"], "local_cpu_preview")
 
     def test_both_legacy_bundles_load(self):
-        final = EmotionPredictor(BUNDLE.with_name("final"))
+        final_dir = BUNDLE.with_name("final")
+        if not final_dir.is_dir():
+            self.skipTest("Requires local handoff/final bundle")
+        final = EmotionPredictor(final_dir)
         for predictor in (self.engine, final):
             self.assertEqual(list(predictor.models), ["scratch", "resnet18"])
             self.assertTrue(all(model.pool_mode == "mean" for model in predictor.models.values()))
