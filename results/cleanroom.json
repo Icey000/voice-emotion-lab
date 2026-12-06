@@ -1,0 +1,18 @@
+{
+  "installed_from": "requirements.txt",
+  "tests_passed": 6,
+  "ran_from": "freshly extracted handoff ZIP, with a separate local CPU environment",
+  "wav_check": {
+    "numpy": "2.2.6",
+    "torch": "2.6.0+cpu",
+    "torchvision": "0.21.0+cpu",
+    "mel_shape": [
+      64,
+      130
+    ],
+    "labels": {
+      "scratch": "Happy",
+      "resnet18": "Anger"
+    }
+  }
+}

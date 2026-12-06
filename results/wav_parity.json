@@ -1,0 +1,232 @@
+{
+  "stats_sha256": "9d10b6e2b39ff2638235b10b1d5fcf4eada2389f674d86b0f13d46ccc264b912",
+  "sample_count": 25,
+  "max_abs_error": 0.0,
+  "samples": [
+    {
+      "filename": "A_bianchengnidenayitian_7_16.wav",
+      "split": "val",
+      "row": 170,
+      "pcm_sha256": "9d01636b82b2b4c849a9c29b8aa1cd13cb19ecaaa0ea199faacc76568ad9b0c4",
+      "max_abs_error": 0.0,
+      "valid_frames": 82,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_humamaoba_3_24.wav",
+      "split": "val",
+      "row": 307,
+      "pcm_sha256": "55b542e595856bd79a482e6a667716791e6775a2dc33db17717f7b72748eb107",
+      "max_abs_error": 0.0,
+      "valid_frames": 142,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_nishiwodeyan_10_1.wav",
+      "split": "val",
+      "row": 357,
+      "pcm_sha256": "cf4ef679b52dc7c713d07c1a72455597bf1ccb0a325b827687f2fa4d46b31e3c",
+      "max_abs_error": 0.0,
+      "valid_frames": 90,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_zhiwomendanchundexiaomeihao_9_5.wav",
+      "split": "val",
+      "row": 757,
+      "pcm_sha256": "2f39c5c2c9561026745d1c8957d175e78ea6a7b46ca68c425954bdfe854e53ac",
+      "max_abs_error": 0.0,
+      "valid_frames": 90,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_bianchengnidenayitian_15_20.wav",
+      "split": "val",
+      "row": 816,
+      "pcm_sha256": "617a7be17a68af23e30e832440c2dafa6678c69fa5f6f813740ca78f9f2fb5f8",
+      "max_abs_error": 0.0,
+      "valid_frames": 50,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_bianchengnidenayitian_3_4.wav",
+      "split": "val",
+      "row": 841,
+      "pcm_sha256": "d44a2fe746a46eb04b411c0d5afed619f41883c23a56f7927d1f4963e5353be1",
+      "max_abs_error": 0.0,
+      "valid_frames": 122,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_bianchengnidenayitian_5_15.wav",
+      "split": "val",
+      "row": 843,
+      "pcm_sha256": "93d603af85ec5d2b7674b79f197d9ad636b0ebc5d8e5ea5bb0f0061664de4bee",
+      "max_abs_error": 0.0,
+      "valid_frames": 94,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_humamaoba_15_8.wav",
+      "split": "val",
+      "row": 932,
+      "pcm_sha256": "0405810447e028e2c5d93fb903f1ffe78445691bf800b418b6361ce2e1234f6c",
+      "max_abs_error": 0.0,
+      "valid_frames": 130,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_humamaoba_7_19.wav",
+      "split": "val",
+      "row": 1014,
+      "pcm_sha256": "49745933d438c90ca6f5a7ddedd1dca0643b6a3ef2679458f8e60f090a4f9a07",
+      "max_abs_error": 0.0,
+      "valid_frames": 166,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_nishiwodeyan_17_9.wav",
+      "split": "val",
+      "row": 1076,
+      "pcm_sha256": "399f085841f8f0003a29614942b2ccb0f34bf1d27c4a2712349354fde51f8d83",
+      "max_abs_error": 0.0,
+      "valid_frames": 158,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_yueguangbianzouqu_2_6.wav",
+      "split": "val",
+      "row": 1257,
+      "pcm_sha256": "a2829a343916f0d46cbbb25ab760943059ab21008c4f356745f298ce00e12eb4",
+      "max_abs_error": 0.0,
+      "valid_frames": 110,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_zhiwomendanchundexiaomeihao_7_14.wav",
+      "split": "val",
+      "row": 1359,
+      "pcm_sha256": "f7a46488ff7bafbafd05773411adf1ad12cf1eaecf25dbeb54ab48b30ba78363",
+      "max_abs_error": 0.0,
+      "valid_frames": 222,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_dahaoshiguang_19_34.wav",
+      "split": "train/epoch_01",
+      "row": 493,
+      "pcm_sha256": "5eaff5d4e7e90e3585f3d0945c09d59c521206814651453b65a36e23cf16200a",
+      "max_abs_error": 0.0,
+      "valid_frames": 166,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_xinlianaishidai_6_42.wav",
+      "split": "train/epoch_01",
+      "row": 522,
+      "pcm_sha256": "d98ff7de8f6b4176d3d6b07f7ac08cbca1edf19fc3ae93fec40e2af79ff92442",
+      "max_abs_error": 0.0,
+      "valid_frames": 222,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_doutinghao_2_17.wav",
+      "split": "train/epoch_01",
+      "row": 1005,
+      "pcm_sha256": "f69120f342128b971742a63f999d8f503c9a558061c1db0d357ca0b32f126c8b",
+      "max_abs_error": 0.0,
+      "valid_frames": 166,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_lamazhengzhuan_10_38.wav",
+      "split": "train/epoch_01",
+      "row": 1367,
+      "pcm_sha256": "2cff85c71e2d84026093503a63b0cd2aae8d84f9e0009bf12efba4c57b5aa716",
+      "max_abs_error": 0.0,
+      "valid_frames": 170,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_haoxiansheng_5_17.wav",
+      "split": "train/epoch_01",
+      "row": 2209,
+      "pcm_sha256": "2624fe2802739bb8b9c3fdefb487ccfe38b07d09fdc24f744ccaa0b85de22d02",
+      "max_abs_error": 0.0,
+      "valid_frames": 62,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_jimaofeishangtian_11_13.wav",
+      "split": "train/epoch_01",
+      "row": 2368,
+      "pcm_sha256": "e27ae7c31753a12ebd1c413a968a3bc54da2b8aa6d8391d1c5ecf4955a25345b",
+      "max_abs_error": 0.0,
+      "valid_frames": 138,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_qinaidereaide_1_1.wav",
+      "split": "train/epoch_01",
+      "row": 3050,
+      "pcm_sha256": "c238f08280581101ab37f24561420c3629ed4c1ddbd592684125632fef0150b1",
+      "max_abs_error": 0.0,
+      "valid_frames": 150,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_banshimitangbanshishang_10_8.wav",
+      "split": "train/epoch_01",
+      "row": 3195,
+      "pcm_sha256": "efcb74c05b2d317b4963034bbff3d6160d77dfba10375296f8cfde9250552f90",
+      "max_abs_error": 0.0,
+      "valid_frames": 134,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_fumuaiqing_14_5.wav",
+      "split": "train/epoch_01",
+      "row": 3666,
+      "pcm_sha256": "4d172ed2a4998e549144a643137fa819d33602f4f8d49f1011f74bcf574106bd",
+      "max_abs_error": 0.0,
+      "valid_frames": 102,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_xinlianaishidai_6_55.wav",
+      "split": "train/epoch_01",
+      "row": 3927,
+      "pcm_sha256": "0de4e1b2c45870197f8411566be7c1d70c4902731fc846951a913cbdb1e31a5f",
+      "max_abs_error": 0.0,
+      "valid_frames": 278,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "A_xinlianaishidai_3_4.wav",
+      "split": "train/epoch_01",
+      "row": 5750,
+      "pcm_sha256": "a8395b9ff29d3c1f70090af762e90226e15ebec886319674dcee4de4330aca3a",
+      "max_abs_error": 0.0,
+      "valid_frames": 298,
+      "crop_start_samples": 2240
+    },
+    {
+      "filename": "B_doutinghao_19_38.wav",
+      "split": "train/epoch_01",
+      "row": 6454,
+      "pcm_sha256": "08bef5beac7f805c5b5dc05acd933fb90f83b1b934d7861e8aaf8ef8f5a890e5",
+      "max_abs_error": 0.0,
+      "valid_frames": 138,
+      "crop_start_samples": 0
+    },
+    {
+      "filename": "B_ershibuhuo_5_8.wav",
+      "split": "train/epoch_01",
+      "row": 6468,
+      "pcm_sha256": "05ebdd2cb99870b1a6fec5aa288f3c8bb3d2f0614b0be0c9a5d04f8cee0ff52a",
+      "max_abs_error": 0.0,
+      "valid_frames": 162,
+      "crop_start_samples": 0
+    }
+  ]
+}

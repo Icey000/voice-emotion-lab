@@ -1,0 +1,22 @@
+{
+  "annotation": "https://raw.githubusercontent.com/AIM3-RUC/RUCM3ED/5d33b00ea82dd05383bab520e65225edfd0c5743/annotation.json",
+  "splits": {
+    "train": {
+      "unique_files": 6573,
+      "official_filename_matches": 6573,
+      "official_main_emotion_matches": 6573
+    },
+    "val": {
+      "unique_files": 1393,
+      "official_filename_matches": 1393,
+      "official_main_emotion_matches": 1393
+    },
+    "test": {
+      "unique_files": 1894,
+      "official_filename_matches": 1894,
+      "official_main_emotion_matches": 1894
+    }
+  },
+  "speaker_field": "dialogue-local role, not a global voice ID",
+  "wav_reference": "https://huggingface.co/datasets/UnFaZeD07/M3ED/tree/436b297a555fe88ff1d43f44594e163d837af794"
+}

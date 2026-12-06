@@ -1,0 +1,22 @@
+{
+  "source": "https://api.github.com/repos/CheyneyComputerScience/CREMA-D/git/trees/1658cd342dff90010aa843eaeebd53610a08b1dc?recursive=1",
+  "release_commit": "1658cd342dff90010aa843eaeebd53610a08b1dc",
+  "label_definition": "intended filename emotion",
+  "split_seed": 42,
+  "rows": 6170,
+  "speakers": {
+    "train": 63,
+    "val": 14,
+    "test": 14
+  },
+  "clips_per_split": {
+    "val": 952,
+    "train": 4268,
+    "test": 950
+  },
+  "excluded": [
+    "FEA",
+    "1076_MTI_SAD_XX.wav (silent according to upstream README)"
+  ],
+  "status": "Manifest only. Raw WAV quality and model performance have not been evaluated."
+}

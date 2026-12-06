@@ -1,0 +1,156 @@
+{
+  "stats_sha256": "9d10b6e2b39ff2638235b10b1d5fcf4eada2389f674d86b0f13d46ccc264b912",
+  "label_order": [
+    "Happy",
+    "Neutral",
+    "Sad",
+    "Disgust",
+    "Anger"
+  ],
+  "splits": {
+    "train/epoch_01": {
+      "rows": 6578,
+      "class_counts": [
+        1316,
+        1316,
+        1316,
+        1315,
+        1315
+      ]
+    },
+    "train/epoch_02": {
+      "rows": 6578,
+      "class_counts": [
+        1316,
+        1315,
+        1315,
+        1316,
+        1316
+      ]
+    },
+    "train/epoch_03": {
+      "rows": 6578,
+      "class_counts": [
+        1315,
+        1316,
+        1316,
+        1316,
+        1315
+      ]
+    },
+    "train/epoch_04": {
+      "rows": 6578,
+      "class_counts": [
+        1316,
+        1316,
+        1315,
+        1315,
+        1316
+      ]
+    },
+    "train/epoch_05": {
+      "rows": 6578,
+      "class_counts": [
+        1315,
+        1315,
+        1316,
+        1316,
+        1316
+      ]
+    },
+    "train/epoch_06": {
+      "rows": 6578,
+      "class_counts": [
+        1316,
+        1316,
+        1316,
+        1315,
+        1315
+      ]
+    },
+    "train/epoch_07": {
+      "rows": 6578,
+      "class_counts": [
+        1316,
+        1315,
+        1315,
+        1316,
+        1316
+      ]
+    },
+    "train/epoch_08": {
+      "rows": 6578,
+      "class_counts": [
+        1315,
+        1316,
+        1316,
+        1316,
+        1315
+      ]
+    },
+    "val": {
+      "rows": 1393,
+      "class_counts": [
+        161,
+        561,
+        248,
+        90,
+        333
+      ]
+    },
+    "test": {
+      "rows": 1894,
+      "class_counts": [
+        159,
+        844,
+        408,
+        140,
+        343
+      ]
+    }
+  },
+  "unique_per_split": {
+    "train": {
+      "filename": 6573,
+      "sha256_pcm": 6573,
+      "show": 33
+    },
+    "val": {
+      "filename": 1393,
+      "sha256_pcm": 1393,
+      "show": 7
+    },
+    "test": {
+      "filename": 1894,
+      "sha256_pcm": 1894,
+      "show": 10
+    }
+  },
+  "pairwise_overlaps": {
+    "train/val": {
+      "filename": 0,
+      "sha256_pcm": 0,
+      "show": 0
+    },
+    "train/test": {
+      "filename": 0,
+      "sha256_pcm": 0,
+      "show": 0
+    },
+    "val/test": {
+      "filename": 0,
+      "sha256_pcm": 0,
+      "show": 0
+    }
+  },
+  "matched_file_hashes": 40,
+  "features_checked": [
+    "finite float32",
+    "zero padding",
+    "valid prefix mask",
+    "row labels"
+  ],
+  "fit_split_declared": "train",
+  "evaluation_protocol": "credited_cast_disjoint_proxy",
+  "actual_voice_verified": false
+}

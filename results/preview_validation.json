@@ -1,0 +1,130 @@
+{
+  "split": "val",
+  "stats_sha256": "9d10b6e2b39ff2638235b10b1d5fcf4eada2389f674d86b0f13d46ccc264b912",
+  "protocol": "credited_cast_disjoint_proxy",
+  "actual_voice_verified": false,
+  "cpu_threads": 4,
+  "timing": "1 cached spectrogram; 5 warmup and 30 timed forwards, excludes audio/HTTP",
+  "models": {
+    "scratch": {
+      "samples": 1393,
+      "accuracy": 0.12275664034458005,
+      "uar": 0.19490011750881317,
+      "macro_f1": 0.08630015923427066,
+      "recall": {
+        "Happy": 0.782608695652174,
+        "Neutral": 0.0,
+        "Sad": 0.0,
+        "Disgust": 0.07777777777777778,
+        "Anger": 0.11411411411411411
+      },
+      "labels": [
+        "Happy",
+        "Neutral",
+        "Sad",
+        "Disgust",
+        "Anger"
+      ],
+      "confusion_true_by_predicted": [
+        [
+          126,
+          0,
+          0,
+          6,
+          29
+        ],
+        [
+          449,
+          0,
+          0,
+          32,
+          80
+        ],
+        [
+          201,
+          0,
+          0,
+          9,
+          38
+        ],
+        [
+          71,
+          0,
+          0,
+          7,
+          12
+        ],
+        [
+          290,
+          0,
+          0,
+          5,
+          38
+        ]
+      ],
+      "purpose": "local_cpu_preview",
+      "cpu_forward_median_ms": 19.35739999953512,
+      "cpu_forward_p95_ms": 20.392235000144865
+    },
+    "resnet18": {
+      "samples": 1393,
+      "accuracy": 0.2699210337401292,
+      "uar": 0.26430401376940443,
+      "macro_f1": 0.2230546847720735,
+      "recall": {
+        "Happy": 0.546583850931677,
+        "Neutral": 0.19429590017825313,
+        "Sad": 0.13709677419354838,
+        "Disgust": 0.011111111111111112,
+        "Anger": 0.43243243243243246
+      },
+      "labels": [
+        "Happy",
+        "Neutral",
+        "Sad",
+        "Disgust",
+        "Anger"
+      ],
+      "confusion_true_by_predicted": [
+        [
+          88,
+          27,
+          20,
+          3,
+          23
+        ],
+        [
+          286,
+          109,
+          63,
+          4,
+          99
+        ],
+        [
+          131,
+          44,
+          34,
+          1,
+          38
+        ],
+        [
+          42,
+          19,
+          13,
+          1,
+          15
+        ],
+        [
+          115,
+          48,
+          20,
+          6,
+          144
+        ]
+      ],
+      "purpose": "local_cpu_preview",
+      "cpu_forward_median_ms": 31.56290000060835,
+      "cpu_forward_p95_ms": 34.2526600004021
+    }
+  }
+}

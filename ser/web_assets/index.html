@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice Emotion Lab</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><main>
+<header><p>Social Robotics</p><h1>Voice Emotion Lab</h1>
+<p id="model-status">Loading models…</p></header>
+<section><h2>Listen to a voice</h2><p>Record a short phrase or choose an audio file. The models use up to three seconds from the middle. Audio is processed in memory.</p>
+<div class="controls"><button id="record" type="button">Start recording</button><label class="file" for="upload">Choose audio file</label><input id="upload" type="file" accept="audio/*"></div>
+<p id="status" role="status">Ready</p><audio id="audio" controls hidden></audio></section>
+<section aria-labelledby="mel-head"><h2 id="mel-head">Mel spectrogram</h2><p id="caption">Record or choose audio to see its spectrum.</p>
+<canvas id="mel" width="1000" height="240" aria-label="Mel spectrogram, frequency increasing upwards, time increasing to the right"></canvas>
+<div class="axis"><span>0 s</span><span id="time"></span></div></section>
+<section><h2>Model predictions</h2><div class="results" id="results"></div></section>
+</main></body></html>

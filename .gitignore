@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.local-cache/
+.venv/
+*.part
+*.pt
+*.pth
+*.npy
+
+# Cluster outputs and logs
+runs/
+runs_v2/
+runs_crema_v2/
+logs/
+
+# Large model bundles, archives, and internal handoff/process notes
+handoff/
+要求！/
+语音情绪识别项目-现状与全量训练需求.txt

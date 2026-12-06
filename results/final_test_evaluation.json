@@ -1,0 +1,130 @@
+{
+  "split": "test",
+  "stats_sha256": "9d10b6e2b39ff2638235b10b1d5fcf4eada2389f674d86b0f13d46ccc264b912",
+  "protocol": "credited_cast_disjoint_proxy",
+  "actual_voice_verified": false,
+  "cpu_threads": 4,
+  "timing": "1 cached spectrogram; 5 warmup and 30 timed forwards, excludes audio/HTTP",
+  "models": {
+    "scratch": {
+      "samples": 1894,
+      "accuracy": 0.22228088701161564,
+      "uar": 0.23791147467788742,
+      "macro_f1": 0.17645283183143964,
+      "recall": {
+        "Happy": 0.0,
+        "Neutral": 0.04739336492890995,
+        "Sad": 0.6151960784313726,
+        "Disgust": 0.25,
+        "Anger": 0.27696793002915454
+      },
+      "labels": [
+        "Happy",
+        "Neutral",
+        "Sad",
+        "Disgust",
+        "Anger"
+      ],
+      "confusion_true_by_predicted": [
+        [
+          0,
+          3,
+          95,
+          40,
+          21
+        ],
+        [
+          3,
+          40,
+          471,
+          290,
+          40
+        ],
+        [
+          1,
+          13,
+          251,
+          116,
+          27
+        ],
+        [
+          0,
+          1,
+          84,
+          35,
+          20
+        ],
+        [
+          0,
+          9,
+          116,
+          123,
+          95
+        ]
+      ],
+      "purpose": "albator_full_train",
+      "cpu_forward_median_ms": 9.65025000004971,
+      "cpu_forward_p95_ms": 13.405855000110023
+    },
+    "resnet18": {
+      "samples": 1894,
+      "accuracy": 0.2550158394931362,
+      "uar": 0.2658511954238141,
+      "macro_f1": 0.22760053717387224,
+      "recall": {
+        "Happy": 0.16352201257861634,
+        "Neutral": 0.12203791469194313,
+        "Sad": 0.38480392156862747,
+        "Disgust": 0.14285714285714285,
+        "Anger": 0.5160349854227405
+      },
+      "labels": [
+        "Happy",
+        "Neutral",
+        "Sad",
+        "Disgust",
+        "Anger"
+      ],
+      "confusion_true_by_predicted": [
+        [
+          26,
+          11,
+          51,
+          30,
+          41
+        ],
+        [
+          115,
+          103,
+          255,
+          198,
+          173
+        ],
+        [
+          53,
+          31,
+          157,
+          84,
+          83
+        ],
+        [
+          20,
+          7,
+          47,
+          20,
+          46
+        ],
+        [
+          36,
+          16,
+          60,
+          54,
+          177
+        ]
+      ],
+      "purpose": "albator_full_train",
+      "cpu_forward_median_ms": 15.947899999446236,
+      "cpu_forward_p95_ms": 18.75197500030481
+    }
+  }
+}

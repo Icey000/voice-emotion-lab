@@ -1,0 +1,19 @@
+{
+  "wav_upload": {
+    "frames": 130,
+    "labels": {
+      "scratch": "Happy",
+      "resnet18": "Anger"
+    }
+  },
+  "record_button_virtual_microphone_real_wav": {
+    "frames": 172,
+    "labels": {
+      "scratch": "Happy",
+      "resnet18": "Anger"
+    }
+  },
+  "mobile_layout": "no horizontal overflow",
+  "silence": "HTTP 400",
+  "page_errors": []
+}
